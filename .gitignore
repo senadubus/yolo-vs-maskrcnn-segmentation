@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+venv/
+.env/
+output
+
+# YOLO / ML outputs
+runs/
+*.pt
+*.onnx
+*.engine
+
+# Datasets
+maskrcnn_result/
+yolov8_result/
+datasets/
+balanced_coco/
+yolo_seg/
+DENEME/
+detectron2/
+yolo_dosyalari/
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+# datasets
+datasets/
+
+# model weights
+*.pt
+*.pth
+
+# training outputs
+runs/
+output/
+outputs/
+yolov8_result/
+maskrcnn_result/
+
+# python
+__pycache__/
+*.pyc
+
+# env
+venv/
+.env
